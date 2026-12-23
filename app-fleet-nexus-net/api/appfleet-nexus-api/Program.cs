@@ -39,7 +39,9 @@ try
                     "https://www.fleetnexus.io",
                     "https://localhost:7001",   // local dev
                     "http://localhost:5297",    // local blazor dev http
-                    "https://localhost:7154"    // local blazor dev https
+                    "https://localhost:7154",   // local blazor dev https
+                    "http://localhost:5173",    // local react v2 dev
+                    "http://localhost:4173"     // local react v2 preview
                 )
                 .AllowAnyMethod()
                 .AllowAnyHeader()
