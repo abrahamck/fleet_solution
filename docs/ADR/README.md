@@ -29,3 +29,4 @@ This directory contains the formal record of key architectural decisions made fo
 | [ADR-021](ADR-021-cloud-infrastructure-topology.md) | Cloud Infrastructure & Deployment Topology | Infrastructure & DevOps | Accepted | 2026-06-20 |
 | [ADR-022](ADR-022-vehicle-contact-many-to-many-join-entity.md) | Many-to-Many Vehicle-Contact Association via Join Entity | Data Architecture | Accepted | 2026-09-19 |
 | [ADR-023](ADR-023-polymorphic-contact-point-entity.md) | Separate Typed Contact Point Tables (Phones, Emails, Addresses) | Data Architecture | Accepted | 2026-09-19 |
+| [ADR-024](ADR-024-react-spa-frontend-migration.md) | React + TypeScript SPA Frontend Migration (`appfleet-nexus-ui-v2`) | Frontend Architecture | Accepted | 2026-12-23 |
